@@ -171,8 +171,8 @@ CNN + LSTM is planned as an optional advanced model for temporal video-based dee
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/deepfake-detection-system.git
-cd deepfake-detection-system
+git clone https://github.com/jahid-github/Deepfake-Video-and-Image-Detection-using-Deep-Learning.git
+cd Deepfake-Video-and-Image-Detection-using-Deep-Learning
 ```
 
 Create a virtual environment:
